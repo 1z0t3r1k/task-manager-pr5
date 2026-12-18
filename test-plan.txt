@@ -1,0 +1,8 @@
+Task Manager testing plan
+
+1. Registration and authorization
+2. Task creation
+3. Task editing
+4. Task deletion
+5. Task filtering
+6. Input validation

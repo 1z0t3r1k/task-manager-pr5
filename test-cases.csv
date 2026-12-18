@@ -1,0 +1,5 @@
+ID,Scenario,Expected result
+1,Create task,Task created
+2,Complete task,Status updated
+3,Delete task,Task removed
+4,Empty title,Validation error
